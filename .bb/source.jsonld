@@ -1,0 +1,46 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/okn-registry",
+  "dcterms:title": "OKN KG registry (Proto-OKN / FRINK knowledge-graph registry)",
+  "dcterms:description": "The okn-registry brick is a mirror/fork of the frink-okn/okn-registry repository, the registry of knowledge graphs in the NSF Proto-OKN (Open Knowledge Network) / FRINK program. It contains Markdown registry entries (each with a YAML metadata header) describing each participating knowledge graph, plus example SPARQL queries and MkDocs site sources; a Snakefile compiles the Markdown files into docs/registry/kgs.yaml. The upstream repository declares no LICENSE file.",
+  "dcterms:license": {
+    "@id": "UNSTATED",
+    "dcterms:title": "No LICENSE file in frink-okn/okn-registry or the biobricks-ai fork; GitHub license API returns null"
+  },
+  "biobricks:licenseName": "UNSTATED (no license file in upstream repository)",
+  "biobricks:licenseClass": "unknown",
+  "biobricks:merckCommercialUse": "unknown",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "README.md",
+      "quote": "Source files for registry entries can be found here: https://github.com/frink-okn/okn-registry/tree/main/docs/registry/kgs",
+      "confidence": "high"
+    },
+    {
+      "source": ".git/config",
+      "quote": "url = https://github.com/biobricks-ai/okn-registry.git",
+      "confidence": "high"
+    },
+    {
+      "source": "gh api repos/frink-okn/okn-registry/license",
+      "quote": "GitHub license API returns no license (null spdx_id) for frink-okn/okn-registry; no LICENSE file present in the repository.",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by BioBricks licensing-provenance annotation agent (Claude). okn-registry is a fork of the upstream frink-okn/okn-registry (NSF Proto-OKN / FRINK knowledge-graph registry). The repository holds community-contributed KG registry metadata (Markdown + YAML) and MkDocs sources, not a redistributable third-party dataset. Neither the biobricks-ai fork nor the upstream frink-okn repo contains a LICENSE file (GitHub license API returns null for both), so no redistribution terms are stated. Classified UNSTATED / unknown / unknown. HUMAN CHECK: the Proto-OKN program materials may be covered by an org-wide or program-level license or default GitHub 'all rights reserved'; confirm with FRINK/Proto-OKN before treating this as freely redistributable. Note also that this brick contains descriptive registry metadata rather than the underlying knowledge graphs themselves.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://github.com/frink-okn/okn-registry",
+      "dcterms:title": "frink-okn/okn-registry (Proto-OKN knowledge-graph registry)",
+      "dcterms:license": {
+        "@id": "UNSTATED",
+        "dcterms:title": "No license file present in the upstream repository"
+      },
+      "dcat:landingPage": "https://github.com/frink-okn/okn-registry",
+      "dcterms:publisher": "FRINK / NSF Proto-OKN"
+    }
+  ]
+}
